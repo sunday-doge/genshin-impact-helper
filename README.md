@@ -169,7 +169,7 @@ python tools/build_exe.py
 ## 原学家测评
 
 - 基础 10 题：`python tools/eval_qa.py agent`（HTTP）或 `python tools/eval_qa_direct.py`（进程内）
-- 扩展 13 题（任务文本 / 书籍 / 跨任务逻辑）：`python tools/eval_qa_ext.py`
+- 扩展 20 题（任务文本 / 书籍 / 跨任务逻辑）：`python tools/eval_qa_ext.py`
 - 结果与分析见 [docs/原学家测评.md](docs/原学家测评.md)
 
 ## B 站内容过滤
