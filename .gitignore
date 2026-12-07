@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 本机数据：存档、数据库、日志、缓存、头像、API Key
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# 构建与运行产物
+build/
+dist/
+tmp/
+*.spec
+
+# 体积很大的第三方二进制/源码（本地自备）
+tools/bin/
+tools/anime/
+tools/anime2/
+
+# 本地调试脚本
+tools/_*.py
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

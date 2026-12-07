@@ -1,0 +1,10 @@
+from app import db, catalog, importers
+conn = db.connect(); db.init(conn)
+data = catalog.fetch_raw(); catalog.save_cache(data)
+print("sync:", catalog.sync(conn, data))
+print("import:", importers.load_default_file(conn))
+print("versions:", [(v["version"], v["done"], v["total"]) for v in catalog.versions(conn)][-6:])
+row = conn.execute("SELECT COUNT(*) n FROM achievements").fetchone()
+print("achievements:", row["n"])
+print("done:", conn.execute("SELECT COUNT(*) n FROM progress WHERE done=1").fetchone()["n"])
+print("goals:", len(catalog.goals(conn)))

@@ -1,0 +1,12 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "thinking": "0",
+  "reasoning_effort": "none",
+  "max_tokens": "2000",
+  "thinking_max_tokens": "16000",
+  "lore_model": "",
+  "lore_thinking": "0",
+  "lore_verify": "1"
+}

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞
+    url: https://github.com/sunday-doge/genshin-impact-helper/security/advisories/new
+    about: 请不要公开贴 Key、UID 或可利用细节

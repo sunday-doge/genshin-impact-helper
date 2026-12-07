@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>原神助手 · 成就</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">原</div>
+      <div>
+        <div class="brand-title">原神助手</div>
+        <div class="brand-sub">成就 · 圣遗物 · 抽卡</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="nav-item active" data-view="achievements">成就</button>
+      <button class="nav-item" data-view="artifacts">攻略</button>
+      <button class="nav-item" data-view="lore">原学家</button>
+    <button class="nav-item" data-view="wishes">抽卡</button>
+      <button class="nav-item" data-view="data">数据</button>
+    </nav>
+    <div class="sidebar-foot">
+      <div id="gameInfo" class="muted">读取游戏中…</div>
+    </div>
+  </aside>
+
+  <main id="main" class="main">
+    <div class="loading">加载中…</div>
+  </main>
+</div>
+
+<div id="drawer" class="drawer hidden">
+  <div class="drawer-mask" data-close></div>
+  <div class="drawer-panel">
+    <button class="drawer-close" data-close>×</button>
+    <div id="drawerBody"></div>
+  </div>
+</div>
+
+<div id="playerBar" class="player hidden">
+  <div class="p-info">
+    <div class="p-title" id="playerTitle">未在播放</div>
+    <div class="p-sub" id="playerSub">—</div>
+  </div>
+  <audio id="playerAudio" controls preload="metadata"></audio>
+  <div class="p-actions">
+    <button class="btn" id="playerFlac">导出 FLAC</button>
+    <button class="btn" id="playerClose">关闭</button>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>

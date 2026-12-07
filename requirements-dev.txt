@@ -1,0 +1,5 @@
+# 主程序只需要 Python 3.11+ 标准库，运行时没有第三方依赖。
+# 以下用于浏览器级检查 / 占位头像 / 打包：
+websocket-client>=1.7
+Pillow>=10
+pyinstaller>=6
