@@ -2004,6 +2004,5 @@
   }
 
   refreshSidebar();
-  initPlayer();
   render();
 })();
