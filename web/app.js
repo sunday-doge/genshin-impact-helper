@@ -721,7 +721,7 @@
             toast(r.done ? '已标记完成' : '已取消完成');
             state.overview = null;
             refreshSidebar();
-            if ($('#achTable')) await loadAchTable();
+            if ($('#achTable')) await loadAchGroups();
             await openDetail(a.id);
           } catch (err) {
             toast('操作失败：' + err.message, true);
